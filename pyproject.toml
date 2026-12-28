@@ -24,6 +24,20 @@ classifiers = [
 ]
 requires-python = ">=3.10"
 dependencies = []
+keywords = [
+    "deterministic",
+    "formal-verification",
+    "static-analysis",
+    "dimensional-analysis",
+    "rational-arithmetic",
+    "galois-connection",
+    "schema-migration",
+    "python",
+    "rust",
+    "zero-dependency",
+    "mcp",
+    "model-context-protocol",
+]
 
 [project.optional-dependencies]
 dev = [

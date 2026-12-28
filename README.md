@@ -2,6 +2,17 @@
 
 **exact-lens** — Exact Dimensional Arithmetic & Bidirectional Galois Schema Migration Verifier.
 
+## About
+
+`exact-lens` is a zero-dependency Python 3.10+ and Pure Safe Rust (`#![forbid(unsafe_code)]`) static verifier for exact rational/SI dimensional homogeneity and lossless bidirectional schema migrations.
+
+- **Mathematical Invariants**: `ULP drift = 0` over an 8-dimensional `Z^8` SI + Currency exponent lattice, and lossless Galois lens round-trip `D(U(x), R(x)) = x` with cryptographically sealed residual complement `R(x)`.
+- **Core Modules**:
+  - `GREEN` (`dimexact`): Exact `Z^8` dimensional and checked `i128` / `Fraction` rational prover with AST float/division auditing.
+  - `BLUE` (`galois_mig`): Bidirectional Galois schema migration compiler, extremal `Boundary(S1)` generator, and canonical SHA-256 ledger.
+  - **Shared Infrastructure**: `contracts` (`@invariant_contract`, `@rule_contract`), `pipeline`, `mcp_server` (7-tool Stdio MCP), `rust_bridge`, and `exact-lens-worker` (Pure Safe Rust).
+- **Topics**: `deterministic`, `formal-verification`, `static-analysis`, `dimensional-analysis`, `rational-arithmetic`, `galois-connection`, `schema-migration`, `python`, `rust`, `zero-dependency`, `mcp`, `model-context-protocol`.
+
 Zero-dependency Python 3.10+ and Pure Safe Rust (`#![forbid(unsafe_code)]`) static prover for exact rational/SI dimensional homogeneity (`ULP drift = 0`) and lossless bidirectional Galois schema migrations `D(U(x), R(x)) = x` with automatic shadow rollback and a 7-tool Stdio MCP server.
 
 ## Key Capabilities

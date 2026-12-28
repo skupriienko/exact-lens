@@ -7,6 +7,19 @@ metadata:
   description: >-
     Exact dimensional arithmetic and bidirectional Galois schema migration
     verifier using zero-dependency Python 3.10+ and Pure Safe Rust.
+  tags:
+    - deterministic
+    - formal-verification
+    - static-analysis
+    - dimensional-analysis
+    - rational-arithmetic
+    - galois-connection
+    - schema-migration
+    - python
+    - rust
+    - zero-dependency
+    - mcp
+    - model-context-protocol
   private_quarantined: false
   allow_public_release: true
   wire_protocol: mcp-stdio/2024-11-05

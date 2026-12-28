@@ -1,0 +1,20 @@
+{
+  "name": "exact-lens",
+  "description": "Zero-dependency Python and Pure Safe Rust static prover for exact dimensional arithmetic and bidirectional Galois schema migrations.",
+  "topics": [
+    "deterministic",
+    "formal-verification",
+    "static-analysis",
+    "dimensional-analysis",
+    "rational-arithmetic",
+    "galois-connection",
+    "schema-migration",
+    "python",
+    "rust",
+    "zero-dependency",
+    "mcp",
+    "model-context-protocol"
+  ],
+  "license": "Apache-2.0",
+  "version": "0.1.0"
+}

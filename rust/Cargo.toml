@@ -4,6 +4,8 @@ version = "0.1.0"
 edition = "2021"
 license = "Apache-2.0"
 description = "Pure Safe Rust rational, dimensional, and canonical SHA-256 worker for exact-lens."
+keywords = ["dimensional", "rational", "galois", "schema-migration", "verification"]
+categories = ["mathematics", "development-tools"]
 
 [[bin]]
 name = "exact-lens-worker"
