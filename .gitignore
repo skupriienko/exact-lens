@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+rust/target/
+target/
+dist/
+build/
+*.egg-info/
+.coverage
+htmlcov/
+.venv/
+venv/
+src/exact_lens/_bin/

@@ -1,0 +1,55 @@
+apiVersion: ofs/v1
+kind: SoftwareFactory
+metadata:
+  name: exact-lens
+  mode: single
+  archetype: oss-rust-hybrid
+  description: >-
+    Exact dimensional arithmetic and bidirectional Galois schema migration
+    verifier using zero-dependency Python 3.10+ and Pure Safe Rust.
+  private_quarantined: false
+  allow_public_release: true
+  wire_protocol: mcp-stdio/2024-11-05
+  andon_quarantine_on_failure: true
+  evidence_bundle_required: true
+  repos:
+    - exact-lens
+workers:
+  - id: builder
+    role: implementer
+    harness: antigravity
+    write_set:
+      - src/
+      - rust/
+      - pyproject.toml
+      - factory.yaml
+  - id: verifier
+    role: independent_verifier
+    harness: pytest
+    write_set:
+      - tests/
+stages:
+  - id: implement
+    order: 1
+    isolated_context: true
+    max_tokens: 64000
+  - id: verify
+    order: 2
+    isolated_context: true
+    max_tokens: 64000
+runners:
+  - id: local-sandbox
+    type: process
+    worktree_isolation: true
+    network_egress: false
+scorers:
+  - id: det-pytest
+    type: deterministic
+    command: pytest -q -W error tests
+    order: 1
+    required: true
+  - id: det-cargo
+    type: deterministic
+    command: cargo test --manifest-path rust/Cargo.toml
+    order: 2
+    required: true

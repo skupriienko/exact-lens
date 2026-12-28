@@ -1,0 +1,10 @@
+[package]
+name = "exact-lens-worker"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Pure Safe Rust rational, dimensional, and canonical SHA-256 worker for exact-lens."
+
+[[bin]]
+name = "exact-lens-worker"
+path = "src/main.rs"
